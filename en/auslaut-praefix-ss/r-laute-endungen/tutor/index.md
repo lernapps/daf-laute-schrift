@@ -51,9 +51,9 @@ Peter listens closely when Mina talks about her **Bruder** and her **Lehrer**: t
 
 Sound-Spelling Board: R-sounds and unstressed endings:
 - Position / Ending | Standard German pronunciation | Examples
-- **r** before a vowel | soft uvular r in the back of the throat (not English r) | **R**egen, **Br**ot, F**r**au, hö**r**en
-- **-er** at word end / after long vowel | vocalized r: sounds like a short, relaxed **-a** | Lehr**er**, Brud**er**, Somm**er**, h**ier**
-- **-en / -el** (unstressed) | very short schwa (*e* barely heard) | mach**en**, komm**en**, Äpf**el**, Taf**el**
+- **r** before a vowel | soft r in the back of the throat (not English r) | **R**egen, **Br**ot, F**r**au, hö**r**en
+- **-er** at word end / after long vowel | open r: sounds like a short, relaxed **-a** | Lehr**er**, Brud**er**, Somm**er**, h**ier**
+- **-en / -el** (unstressed) | tiny, relaxed 'uh' sound (*e* barely heard) | mach**en**, komm**en**, Äpf**el**, Taf**el**
 
 **Remember: Drop the English tongue curl**
 
@@ -83,7 +83,7 @@ In English, the tongue tip curls back (*car*). In German, keep your tongue tip r
 
 - Task: Match each word to its pronunciation note on Peter's board.
 - Answer format: match each item on the left with one on the right
-- Solution: Brötchen (Br-) – consonantal r before a vowel; Computer (-er) – vocalized -er (sounds close to -a); lernen (-en) – reduced unstressed ending (brief schwa); Fahrrad (-hr) – first r after long vowel vocalized, second consonantal
+- Solution: Brötchen (Br-) – soft throat-r before a vowel; Computer (-er) – open -er (sounds close to short -a); lernen (-en) – short unstressed ending (e barely heard); Fahrrad (-hr) – first r sounds like a short -a, second r is a soft throat-r
 - Explanation: Natural German flows smoothly because unstressed endings (*-er, -en, -el*) stay short and relaxed rather than spelling out every vowel.
 - Link: [../?via=tutor#endungen-natuerlich](../?via=tutor#endungen-natuerlich)
 

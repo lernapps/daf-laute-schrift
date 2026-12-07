@@ -56,7 +56,7 @@ B1 comma rules for relative and infinitive clauses:
 - **Relative clause** at end | always a comma **before** it | Das ist der Blog**,** den Peter schreibt.
 - **Embedded** relative clause | **two** commas (like brackets) | Der Lehrer**,** der uns hilft**,** heißt Herr Braun.
 - **um / ohne / (an)statt … zu** | comma is **always mandatory** | Peter übt täglich**,** um klarer zu sprechen.
-- Infinitive with **zu** after noun/correlate | comma is **mandatory** (e.g. *Zeit, Lust, es*) | Er hat Lust**,** einen Artikel zu schreiben.
+- Infinitive with **zu** after noun / hint word | comma is **mandatory** (e.g. *Zeit, Lust, es*) | Er hat Lust**,** einen Artikel zu schreiben.
 
 **Remember: The #1 relative-clause comma trap**
 
@@ -77,7 +77,7 @@ With an embedded relative clause, never forget the **closing comma** right after
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Die Schülerin, die neben Peter sitzt, heißt Nadia. – Correct! The relative clause *die neben Peter sitzt* is framed by two commas like brackets.
   - ✗ Die Schülerin, die neben Peter sitzt heißt Nadia. – The closing comma between the two verbs *sitzt* and *heißt* is missing.
-  - ✗ Die Schülerin die neben Peter sitzt, heißt Nadia. – In German, every relative clause needs an opening comma too (unlike restrictive relative clauses in English).
+  - ✗ Die Schülerin die neben Peter sitzt, heißt Nadia. – In German, every relative clause needs an opening comma too (even where English leaves commas out, as in *the girl who sits next to Peter*).
 - Solution: Die Schülerin, die neben Peter sitzt, heißt Nadia.
 - Explanation: Unlike English, German sets **every** relative clause off with commas — when embedded mid-sentence, it needs **two** commas.
 - Link: [../?via=tutor#eingeschobener-relativsatz](../?via=tutor#eingeschobener-relativsatz)
@@ -92,7 +92,7 @@ With an embedded relative clause, never forget the **closing comma** right after
   - ✓ Mina hat keine Zeit [ ] heute länger zu bleiben. – Correct! The infinitive phrase depends on the noun *Zeit* → comma is mandatory.
   - ✗ Peter lernt [ ] Deutsch. – This is a simple main clause with no subordinate or infinitive clause — no comma here.
 - Solution: Peter geht in die Bibliothek [ ] um in Ruhe zu lernen.; Lukas ging los [ ] ohne seine Jacke mitzunehmen.; Mina hat keine Zeit [ ] heute länger zu bleiben.
-- Explanation: Always use a comma before **um / ohne / (an)statt … zu** and before infinitive phrases depending on a noun (*Zeit, Lust, Plan*) or correlate (*es, daran*).
+- Explanation: Always use a comma before **um / ohne / (an)statt … zu** and before infinitive phrases depending on a noun (*Zeit, Lust, Plan*) or hint word (*es, daran*).
 - Link: [../?via=tutor#infinitiv-komma-pflicht](../?via=tutor#infinitiv-komma-pflicht)
 
 ### Exercise b1-komma-regeln-check

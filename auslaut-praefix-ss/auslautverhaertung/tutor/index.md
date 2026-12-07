@@ -43,7 +43,7 @@ b, d und g am Wort- oder Silbenende stimmlos wie p, t und k aussprechen und mit 
 
 ### Warum klingt Tag wie Tak?
 
-Im Deutschunterricht fragt Peter verwirrt: *„Lukas sagt **Tak**, **Kint** und **gelp** – aber im Buch steht **Tag**, **Kind** und **gelb**!“* Herr Braun ergänzt ein neues Feld auf der **Laut-Schrift-Tafel**: Am Wort- oder Silbenende werden stimmhafte Konsonanten im Deutschen immer stimmlos gesprochen.
+Im Deutschunterricht fragt Peter verwirrt: *„Lukas sagt **Tak**, **Kint** und **gelp** – aber im Buch steht **Tag**, **Kind** und **gelb**!“* Herr Braun ergänzt ein neues Feld auf der **Laut-Schrift-Tafel**: Am Wort- oder Silbenende werden weiche Buchstaben (**b, d, g**) im Deutschen immer hart ausgesprochen (**p, t, k**) – man nennt das **Auslautverhärtung**.
 
 - Aufgabe `auslaut-klang-erkennen` (unten)
 

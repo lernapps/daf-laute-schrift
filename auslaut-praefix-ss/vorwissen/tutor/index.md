@@ -43,7 +43,7 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurze Wiederholung zu trennbaren Verben vor dem Kapitel zu Präfixakzenten.
 
-In diesem Kapitel lernst du, wie man Verbpräfixe richtig betont. Dafür brauchst du aus der Grammatik die trennbaren Verben (Separable prefix verbs): I can use separable verbs like aufstehen, einkaufen, and anrufen with the prefix at the end of a main clause.
+In diesem Kapitel lernst du, wie man Verbpräfixe richtig betont. Dafür brauchst du aus der Grammatik die trennbaren Verben: Du setzt Verben wie *aufstehen*, *einkaufen* und *anrufen* mit dem Präfix ans Ende des Hauptsatzes.
 
 **Merke: Kurz-Check im Kopf**
 

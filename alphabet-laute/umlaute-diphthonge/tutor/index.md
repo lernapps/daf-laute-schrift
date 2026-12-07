@@ -51,7 +51,7 @@ Bild: Peters Laut-Schrift-Tafel mit vier Karten für ä (offenes e wie Bäcker, 
 
 ### Diphthonge: Zwei Vokale verschmelzen zu einem Klang
 
-Bei einem **Diphthong** (Doppellaut) gleitet die Stimme in einer Silbe von einem Vokal zum nächsten. Achte besonders auf **ei** (*ai*) gegen **ie** (langes *i*): *Wein* (*wine*) und *Wien* (*Vienna*) klingen völlig verschieden!
+Bei einem **Diphthong** (Doppellaut) gleitet die Stimme in einer Silbe von einem Vokal zum nächsten. Achte besonders auf **ei** (*ai*) gegen **ie** (langes *i*): *Bein* (*leg*) und *Biene* (*bee*) klingen völlig verschieden!
 
 Diphthonge und ie im Vergleich:
 - Schreibung | Klang | Beispiele

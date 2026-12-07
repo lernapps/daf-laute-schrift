@@ -51,7 +51,7 @@ Picture: Peter's Sound-Spelling Board with four cards for ä (open eh: Bäcker, 
 
 ### Diphthongs: Two Vowels Blending into One Sound
 
-In a **diphthong** (a two-vowel glide), your voice smoothly slides from one vowel to the next in one syllable. Watch **ei** (*eye*) versus **ie** (long *ee*): *Wein* (*wine*) and *Wien* (*Vienna*) sound completely different!
+In a **diphthong** (a two-vowel glide), your voice smoothly slides from one vowel to the next in one syllable. Watch **ei** (*eye*) versus **ie** (long *ee*): *Bein* (*leg*) and *Biene* (*bee*) sound completely different!
 
 Diphthongs and ie compared:
 - Spelling | Sound | Examples

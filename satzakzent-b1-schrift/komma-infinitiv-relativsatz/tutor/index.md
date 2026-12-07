@@ -77,7 +77,7 @@ Vergiss bei einem eingeschobenen Relativsatz nie das **zweite Komma** direkt nac
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Schülerin, die neben Peter sitzt, heißt Nadia. – Richtig! Der Relativsatz *die neben Peter sitzt* wird links und rechts wie in Klammern von zwei Kommas begrenzt.
   - ✗ Die Schülerin, die neben Peter sitzt heißt Nadia. – Hier fehlt das zweite Komma zwischen den beiden Verben *sitzt* und *heißt*.
-  - ✗ Die Schülerin die neben Peter sitzt, heißt Nadia. – Im Deutschen braucht jeder Relativsatz auch am Anfang ein Komma (anders als restriktive Relativsätze im Englischen).
+  - ✗ Die Schülerin die neben Peter sitzt, heißt Nadia. – Im Deutschen braucht jeder Relativsatz auch am Anfang ein Komma (auch dort, wo Englisch kein Komma setzt).
 - Lösung: Die Schülerin, die neben Peter sitzt, heißt Nadia.
 - Erklärung: Anders als im Englischen trennt das Deutsche **jeden** Relativsatz mit Kommas ab – steht er in der Satzmitte, braucht er **zwei** Kommas.
 - Link: [../?via=tutor#eingeschobener-relativsatz](../?via=tutor#eingeschobener-relativsatz)

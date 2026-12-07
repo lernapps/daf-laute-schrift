@@ -43,7 +43,7 @@ This page is a recap: it goes over something the child should already know, and 
 
 A quick recap of separable prefix verbs before learning verb-prefix stress.
 
-In this chapter you will learn how to stress German verb prefixes. For that, you need one grammar building block: Separable prefix verbs — I can use separable verbs like aufstehen, einkaufen, and anrufen with the prefix at the end of a main clause.
+In this chapter you will learn how to stress German verb prefixes. For that, you need one grammar building block: separable prefix verbs like *aufstehen*, *einkaufen*, and *anrufen*, where the prefix moves to the end of a main clause.
 
 **Remember: Quick mental check**
 

@@ -51,11 +51,11 @@ Peter hört genau hin, wenn Mina von ihrem **Bruder** und ihrem **Lehrer** erzä
 
 Laut-Schrift-Tafel: R-Laute und unbetonte Endungen:
 - Position / Endung | Aussprache im Standarddeutschen | Beispiele
-- **r** vor einem Vokal | weiches Reibe-r hinten im Rachen (nicht englisch gerollt) | **R**egen, **Br**ot, F**r**au, hö**r**en
-- **-er** am Wortende / nach langem Vokal | vokalisiertes r: klingt wie kurzes, offenes **-a** | Lehr**er**, Brud**er**, Somm**er**, h**ier**
-- **-en / -el** (unbetont) | sehr kurzes Schwa (*e* fast verschluckt) | mach**en**, komm**en**, Äpf**el**, Taf**el**
+- **r** vor einem Vokal | weiches Rachen-r hinten im Hals (nicht englisch gerollt) | **R**egen, **Br**ot, F**r**au, hö**r**en
+- **-er** am Wortende / nach langem Vokal | offenes r: klingt wie ein kurzes, entspanntes **-a** | Lehr**er**, Brud**er**, Somm**er**, h**ier**
+- **-en / -el** (unbetont) | sehr kurzes, entspanntes *e* (fast verschluckt) | mach**en**, komm**en**, Äpf**el**, Taf**el**
 
-**Merke: Kein englisches Retroflex-R**
+**Merke: Zungenspitze nicht nach hinten rollen**
 
 Im Englischen biegt sich die Zungenspitze nach hinten (*car*). Im Deutschen bleibt die Zungenspitze entspannt vorn hinter den unteren Zähnen – besonders bei **-er** (*Wasser, Wetter, super*).
 
@@ -83,7 +83,7 @@ Im Englischen biegt sich die Zungenspitze nach hinten (*car*). Im Deutschen blei
 
 - Aufgabe: Ordne jedes Wort der passenden Aussprache-Notiz auf Peters Tafel zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Brötchen (Br-) – konsonantisches r vor Vokal; Computer (-er) – vokalisiertes -er (klingt fast wie -a); lernen (-en) – reduzierte unbetonte Endung (kurzes Schwa); Fahrrad (-hr) – erstes r nach langem Vokal vokalisiert, zweites konsonantisch
+- Lösung: Brötchen (Br-) – weiches Rachen-r vor einem Vokal; Computer (-er) – offenes -er (klingt fast wie kurzes -a); lernen (-en) – kurze, unbetonte Endung (e fast verschluckt); Fahrrad (-hr) – erstes r klingt wie kurzes -a, zweites wie ein weiches Rachen-r
 - Erklärung: Natürliches Deutsch klingt fließend, weil unbetonte Endungen (*-er, -en, -el*) kurz und entspannt bleiben, statt jede Silbe voll auszubuchstabieren.
 - Link: [../?via=tutor#endungen-natuerlich](../?via=tutor#endungen-natuerlich)
 
