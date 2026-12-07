@@ -59,22 +59,25 @@ blocks:
         rows:
           - - { de: "**r** vor einem Vokal", en: "**r** before a vowel" }
             - {
-                de: "weiches Reibe-r hinten im Rachen (nicht englisch gerollt)",
-                en: "soft uvular r in the back of the throat (not English r)",
+                de: "weiches Rachen-r hinten im Hals (nicht englisch gerollt)",
+                en: "soft r in the back of the throat (not English r)",
               }
             - { de: "**R**egen, **Br**ot, F**r**au, hö**r**en", en: "**R**egen, **Br**ot, F**r**au, hö**r**en" }
           - - { de: "**-er** am Wortende / nach langem Vokal", en: "**-er** at word end / after long vowel" }
             - {
-                de: "vokalisiertes r: klingt wie kurzes, offenes **-a**",
-                en: "vocalized r: sounds like a short, relaxed **-a**",
+                de: "offenes r: klingt wie ein kurzes, entspanntes **-a**",
+                en: "open r: sounds like a short, relaxed **-a**",
               }
             - { de: "Lehr**er**, Brud**er**, Somm**er**, h**ier**", en: "Lehr**er**, Brud**er**, Somm**er**, h**ier**" }
           - - { de: "**-en / -el** (unbetont)", en: "**-en / -el** (unstressed)" }
-            - { de: "sehr kurzes Schwa (*e* fast verschluckt)", en: "very short schwa (*e* barely heard)" }
+            - {
+                de: "sehr kurzes, entspanntes *e* (fast verschluckt)",
+                en: "tiny, relaxed 'uh' sound (*e* barely heard)",
+              }
             - { de: "mach**en**, komm**en**, Äpf**el**, Taf**el**", en: "mach**en**, komm**en**, Äpf**el**, Taf**el**" }
       - type: note
         title:
-          de: "Kein englisches Retroflex-R"
+          de: "Zungenspitze nicht nach hinten rollen"
           en: "Drop the English tongue curl"
         blocks:
           - type: text
@@ -95,16 +98,17 @@ blocks:
           en: "Match each word to its pronunciation note on Peter's board."
         pairs:
           - left: { de: "Brötchen (Br-)", en: "Brötchen (Br-)" }
-            right: { de: "konsonantisches r vor Vokal", en: "consonantal r before a vowel" }
+            right: { de: "weiches Rachen-r vor einem Vokal", en: "soft throat-r before a vowel" }
           - left: { de: "Computer (-er)", en: "Computer (-er)" }
-            right: { de: "vokalisiertes -er (klingt fast wie -a)", en: "vocalized -er (sounds close to -a)" }
+            right: { de: "offenes -er (klingt fast wie kurzes -a)", en: "open -er (sounds close to short -a)" }
           - left: { de: "lernen (-en)", en: "lernen (-en)" }
-            right: { de: "reduzierte unbetonte Endung (kurzes Schwa)", en: "reduced unstressed ending (brief schwa)" }
+            right:
+              { de: "kurze, unbetonte Endung (e fast verschluckt)", en: "short unstressed ending (e barely heard)" }
           - left: { de: "Fahrrad (-hr)", en: "Fahrrad (-hr)" }
             right:
               {
-                de: "erstes r nach langem Vokal vokalisiert, zweites konsonantisch",
-                en: "first r after long vowel vocalized, second consonantal",
+                de: "erstes r klingt wie kurzes -a, zweites wie ein weiches Rachen-r",
+                en: "first r sounds like a short -a, second r is a soft throat-r",
               }
         explanation:
           de: "Natürliches Deutsch klingt fließend, weil unbetonte Endungen (*-er, -en, -el*) kurz und entspannt bleiben, statt jede Silbe voll auszubuchstabieren."

@@ -48,8 +48,8 @@ blocks:
               }
             correct: false
             info:
-              de: "Im Deutschen braucht jeder Relativsatz auch am Anfang ein Komma (anders als restriktive Relativsätze im Englischen)."
-              en: "In German, every relative clause needs an opening comma too (unlike restrictive relative clauses in English)."
+              de: "Im Deutschen braucht jeder Relativsatz auch am Anfang ein Komma (auch dort, wo Englisch kein Komma setzt)."
+              en: "In German, every relative clause needs an opening comma too (even where English leaves commas out, as in *the girl who sits next to Peter*)."
         explanation:
           de: "Anders als im Englischen trennt das Deutsche **jeden** Relativsatz mit Kommas ab – steht er in der Satzmitte, braucht er **zwei** Kommas."
           en: "Unlike English, German sets **every** relative clause off with commas — when embedded mid-sentence, it needs **two** commas."
@@ -96,7 +96,7 @@ blocks:
                 de: "Peter übt täglich**,** um klarer zu sprechen.",
                 en: "Peter übt täglich**,** um klarer zu sprechen.",
               }
-          - - { de: "Infinitiv mit **zu** nach Nomen/Hinweiswort", en: "Infinitive with **zu** after noun/correlate" }
+          - - { de: "Infinitiv mit **zu** nach Nomen/Hinweiswort", en: "Infinitive with **zu** after noun / hint word" }
             - {
                 de: "Komma ist **Pflicht** (z. B. *Zeit, Lust, es*)",
                 en: "comma is **mandatory** (e.g. *Zeit, Lust, es*)",
@@ -158,7 +158,7 @@ blocks:
               en: "This is a simple main clause with no subordinate or infinitive clause — no comma here."
         explanation:
           de: "Ein Komma steht immer bei **um / ohne / (an)statt … zu** sowie bei Infinitivgruppen, die von einem Nomen (*Zeit, Lust, Plan*) oder einem Hinweiswort (*es, daran*) abhängen."
-          en: "Always use a comma before **um / ohne / (an)statt … zu** and before infinitive phrases depending on a noun (*Zeit, Lust, Plan*) or correlate (*es, daran*)."
+          en: "Always use a comma before **um / ohne / (an)statt … zu** and before infinitive phrases depending on a noun (*Zeit, Lust, Plan*) or hint word (*es, daran*)."
       - type: ordering
         id: b1-komma-regeln-check
         text:

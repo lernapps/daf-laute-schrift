@@ -68,8 +68,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Bei einem **Diphthong** (Doppellaut) gleitet die Stimme in einer Silbe von einem Vokal zum nächsten. Achte besonders auf **ei** (*ai*) gegen **ie** (langes *i*): *Wein* (*wine*) und *Wien* (*Vienna*) klingen völlig verschieden!"
-          en: "In a **diphthong** (a two-vowel glide), your voice smoothly slides from one vowel to the next in one syllable. Watch **ei** (*eye*) versus **ie** (long *ee*): *Wein* (*wine*) and *Wien* (*Vienna*) sound completely different!"
+          de: "Bei einem **Diphthong** (Doppellaut) gleitet die Stimme in einer Silbe von einem Vokal zum nächsten. Achte besonders auf **ei** (*ai*) gegen **ie** (langes *i*): *Bein* (*leg*) und *Biene* (*bee*) klingen völlig verschieden!"
+          en: "In a **diphthong** (a two-vowel glide), your voice smoothly slides from one vowel to the next in one syllable. Watch **ei** (*eye*) versus **ie** (long *ee*): *Bein* (*leg*) and *Biene* (*bee*) sound completely different!"
       - type: table
         caption:
           de: "Diphthonge und ie im Vergleich"
